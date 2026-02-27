@@ -1,0 +1,15 @@
+# Frontend specific
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.local
+.env.production
+package-lock.json
+yarn.lock
+*.local
+coverage/
+.nyc_output/
+.DS_Store
+*.log
+.vite/
